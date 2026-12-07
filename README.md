@@ -52,7 +52,7 @@ jobs:
 | `path` | `.` | A skill folder, a `SKILL.md` file, or a folder that holds many skills. Every `SKILL.md` below it is checked. |
 | `min-score` | none | Fail when any skill scores below this number. With no value, the check fails only on errors. |
 | `min-area-grade` | none | Fail when an area grades below a limit: `B` for every area, or `security=A` for one area (`spec`, `description`, `structure`, `security`). Separate several with spaces. |
-| `validator-version` | `0.8.0` | The `@skillland/validator` version to run. |
+| `validator-version` | `0.9.0` | The `@skillland/validator` version to run. |
 
 ## Outputs
 
