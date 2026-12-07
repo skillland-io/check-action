@@ -21,7 +21,7 @@ inputs:
   validator-version:
     description: Version of @skillland/validator to run.
     required: false
-    default: 0.9.0
+    default: 0.10.1
 
 outputs:
   score:
