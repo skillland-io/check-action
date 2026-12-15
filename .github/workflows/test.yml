@@ -32,6 +32,24 @@ jobs:
           test "${{ steps.check.outputs.skills }}" = "1"
           test "${{ steps.check.outputs.failed }}" = "0"
 
+  pass-multi-limit:
+    name: Passes several area grade limits
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - id: check
+        uses: ./
+        with:
+          path: test/good-skill
+          min-area-grade: A security=A
+      - name: Check the outputs
+        shell: bash
+        run: |
+          test "${{ steps.check.outputs.score }}" = "100"
+          test "${{ steps.check.outputs.grade }}" = "A"
+          test "${{ steps.check.outputs.skills }}" = "1"
+          test "${{ steps.check.outputs.failed }}" = "0"
+
   fail:
     name: Fails a bad skill
     runs-on: ubuntu-latest
