@@ -1,5 +1,5 @@
 name: Skillland skill check
-description: Lint agent skills (SKILL.md) for Claude Code, Codex and Cursor in CI. Every rule quotes its official source.
+description: Lint agent skills (SKILL.md) for Claude Code, Codex and Grok Build in CI. Every rule quotes its official source.
 author: Skillland
 branding:
   icon: check-square
