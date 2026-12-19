@@ -10,9 +10,9 @@ Website: **[skillland.io](https://skillland.io)**. Check a skill in the browser,
 
 ![The action adds an annotation on each finding's line of SKILL.md in the pull request and writes a job summary with each skill's score and area grades](https://raw.githubusercontent.com/skillland-io/check-action/main/.github/preview.png)
 
-A GitHub Action that lints agent skills (`SKILL.md` folders) for Claude Code, Codex and Cursor on every push and pull request. It runs the open [`@skillland/validator`](https://github.com/skillland-io/skill-validator), the same rules that score the public skills on [skillland.io](https://skillland.io).
+A GitHub Action that lints agent skills (`SKILL.md` folders) for Claude Code, Codex and Grok Build (formerly Cursor) on every push and pull request. It runs the open [`@skillland/validator`](https://github.com/skillland-io/skill-validator), the same rules that score the public skills on [skillland.io](https://skillland.io).
 
-Every rule quotes the official guidance it relies on: the [Agent Skills specification](https://agentskills.io/specification), Anthropic's, OpenAI's and Cursor's docs, and the OWASP Agentic Skills Top 10. Read each rule and its source at [skillland.io/validate/rules](https://skillland.io/validate/rules).
+Every rule quotes the official guidance it relies on: the [Agent Skills specification](https://agentskills.io/specification), Anthropic's, OpenAI's and Grok Build's docs, and the OWASP Agentic Skills Top 10. Read each rule and its source at [skillland.io/validate/rules](https://skillland.io/validate/rules).
 
 ## What you get
 
@@ -52,7 +52,7 @@ jobs:
 | `path` | `.` | A skill folder, a `SKILL.md` file, or a folder that holds many skills. Every `SKILL.md` below it is checked. |
 | `min-score` | none | Fail when any skill scores below this number. With no value, the check fails only on errors. |
 | `min-area-grade` | none | Fail when an area grades below a limit: `B` for every area, or `security=A` for one area (`spec`, `description`, `structure`, `security`). Separate several with spaces. |
-| `validator-version` | `0.11.0` | The `@skillland/validator` version to run. |
+| `validator-version` | `0.12.0` | The `@skillland/validator` version to run. |
 
 ## Outputs
 
